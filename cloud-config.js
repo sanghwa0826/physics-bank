@@ -1,1 +1,4 @@
-window.PHYSICS_CLOUD = {url:'sb_publishable_2fmcA0u7hvB1unCP6owBkA_JipnB9iK', key:'sb_secret_CHO0HuoQE907aGUeeKZXvw_UvAiLEEW'}; // Supabase project URL and publishable/anon key ONLY. Never service_role.
+window.PHYSICS_CLOUD = {
+    url: 'https://cpbagmvfblnhenoijniu.supabase.co',
+    key: 'sb_publishable_2fmcA0u7hvB1unCP6owBkA_JipnB9iK'
+};
